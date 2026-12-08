@@ -136,3 +136,5 @@ le mot de passe lui-même).
 
 Tout reste sur votre réseau. L'intégration n'envoie que des requêtes GET à
 l'adresse saisie, avec les identifiants quand vous en avez donné.
+
+Iskra et son logo sont des marques d'Iskra. Cette intégration est non officielle, sans lien avec Iskra ni approuvée par Iskra.

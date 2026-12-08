@@ -165,3 +165,4 @@ threshold }` per meter and takes nothing; the second, 3 s to 5 min later in
   the serial read in the same session.
 - The time blocks (tariff blocks) of the IE meters, as plain sensors.
 - A device for the gateway itself (firmware, number of meters).
+- 2026-12-08 — Logo: forbidden; https://www.iskra.eu/en/legal-notices-footer-link/ (the use of the registered trademarks and service marks is prohibited without prior written consent of Iskra); no brand kit found; holder read there as "Iskra" (the page names Iskra d.d., Iskra d.o.o. inconsistently, so no legal form given); trademark notice added.

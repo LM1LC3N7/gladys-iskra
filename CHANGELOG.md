@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Iskra (no logo: its legal notice requires prior written consent to use its marks)
+
 ## [0.1.4] - 2026-12-03
 
 ### Security

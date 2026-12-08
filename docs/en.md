@@ -124,3 +124,5 @@ the refused password (never the password itself).
 
 Everything stays on your network. The integration only sends GET requests to
 the address you entered, with the login when you gave one.
+
+Iskra and its logo are trademarks of Iskra. This integration is unofficial and is not affiliated with, endorsed or sponsored by Iskra.
